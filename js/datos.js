@@ -1,0 +1,102 @@
+/* Contenido que se repite entre páginas. Editar aquí; fuente: brief (ver .claude/CLAUDE.md).
+   Los clientes son anónimos: usar solo descripciones generales. */
+window.HELICO = {
+  /* Videos de la portada del inicio, en orden (16:9, sin audio). La imagen fija que se ve antes
+     está en index.html. Provisionales: confirmar permisos antes de publicar. */
+  portada: ["img/portada-1.mp4", "img/portada-2.mp4", "img/portada-3.mp4"],
+
+  contacto: {
+    direccion: "Cra 64a # 5 - 75, Cali, Colombia",
+    telefonos: [
+      { texto: "(57) 602 339 9999", enlace: "+576023399999" },
+      { texto: "(57) 311 267 8749", enlace: "+573112678749" }
+    ],
+    correo: "grupohelico@gmail.com",
+    instagram: { texto: "@helicoconstrucciones", url: "https://www.instagram.com/helicoconstrucciones/" }
+  },
+
+  proyectos: [
+    {
+      id: "hotel", grupo: "ejecutados", tipo: "Rehabilitación estructural", titular: "Rehabilitación estructural de un establecimiento hotelero en Pereira",
+      titulo: "Establecimiento hotelero", ciudad: "Pereira", fechas: "Agosto – octubre 2026",
+      resumen: "Refuerzo de elementos estructurales afectados por el sismo del 10 de agosto de 2026.",
+      detalle: "Nuestro equipo intervino y reforzó múltiples elementos estructurales afectados por el sismo del 10 de agosto de 2026, garantizando la seguridad y estabilidad del inmueble.",
+      foto: "img/hotel-1.webp", alt: "Fachada del establecimiento con plataformas elevadoras durante los trabajos", foco: "50% 46%",
+      vertical: true,
+      /* Videos y fotos publicados por el cliente; "sonido" = no se reproduce solo y suena */
+      galeria: [
+        { video: "img/hotel-video-1.mp4", foto: "img/hotel-video-1.webp", sonido: true, alt: "Video del cliente sobre los daños, la obra y el acompañamiento de Helico", pie: "El cliente cuenta el proceso" },
+        { video: "img/hotel-video-2.mp4", foto: "img/hotel-video-2.webp", sonido: true, alt: "Video testimonio del cliente grabado en la recepción", pie: "Testimonio del cliente" },
+        { foto: "img/hotel-2.webp", alt: "Operario con arnés trabajando en la fachada desde una plataforma elevadora", pie: "Trabajo en fachada" },
+        { foto: "img/hotel-3.webp", alt: "Habitación con un muro roto y escombros en el piso", pie: "Daños tras el sismo" },
+        { foto: "img/hotel-4.webp", alt: "Operario retirando escombros junto a un muro descubierto", pie: "Retiro de escombros" },
+        { foto: "img/hotel-5.webp", alt: "Muro abierto y ladrillos acumulados en el piso", pie: "Intervención de muros" }
+      ]
+    },
+    {
+      id: "universidad", grupo: "ejecutados", tipo: "Obra educativa", titular: "Obras de los bloques 1 y 2 de una universidad en Buenaventura",
+      titulo: "Universidad en Buenaventura", ciudad: "Buenaventura", fechas: "2018 – 2025",
+      resumen: "Obras de los bloques 1 y 2 de una institución educativa.",
+      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
+      foto: "img/universidad-1.webp", alt: "Vista aérea de los edificios del campus rodeados de selva", foco: "30% 60%",
+      galeria: [
+        { foto: "img/universidad-2.webp", alt: "Vista aérea del conjunto de edificios del campus", pie: "Vista aérea del campus" },
+        { foto: "img/universidad-3.webp", alt: "Vista aérea cercana de las cubiertas y patios del campus", pie: "Vista aérea del campus" },
+        { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso, la vía interna y el entorno del campus", pie: "Vista aérea del campus" }
+      ]
+    },
+    {
+      id: "obra-cali", grupo: "en-curso", tipo: "Remodelación y adecuación", titular: "En curso: remodelaciones y adecuaciones en Cali",
+      titulo: "Obra en Cali", ciudad: "Cali", fechas: "",
+      foto: "img/obra-cali-1.webp", alt: "Piscina y terraza cubierta de la obra en Cali", foco: "50% 52%",
+      vertical: true,
+      galeria: [
+        { video: "img/obra-cali-video-1.mp4", foto: "img/obra-cali-video-1.webp", alt: "Recorrido por la obra: piscina cercada y movimiento de tierra", pie: "Recorrido de obra" },
+        { video: "img/obra-cali-video-2.mp4", foto: "img/obra-cali-video-2.webp", alt: "Recorrido por la zona de piscina y terraza", pie: "Recorrido de obra" },
+        { foto: "img/obra-cali-2.webp", alt: "Vista elevada de la piscina y el muro perimetral", pie: "Avance de obra" }
+      ],
+      resumen: "Remodelaciones, mejoras y adecuaciones del lugar.",
+      detalle: "Ejecutamos remodelaciones, mejoras y adecuaciones del lugar."
+    },
+    {
+      id: "local-comercial", grupo: "en-curso", tipo: "Desarrollo integral y adecuación", titular: "En curso: local comercial y spa canino para mascotas en Cali",
+      titulo: "Local y spa canino", ciudad: "Cali", fechas: "Desde abril 2026",
+      foto: "img/local-1.webp", alt: "Interior del local, con muro verde y luces de riel",
+      galeria: [
+        { foto: "img/local-2.webp", alt: "Interior del local con ventanales hacia la calle", pie: "Local entregado" },
+        { foto: "img/local-3.webp", alt: "Salón del local con estanterías metálicas", pie: "Local entregado" },
+        { foto: "img/local-5.webp", alt: "Salón interior con persiana metálica y luz de techo", pie: "Local entregado" }
+      ],
+      resumen: "Local comercial para mascotas, ahora en adecuación para peluquería y spa canino.",
+      detalle: "Lideramos el local comercial para mascotas desde la etapa inicial, con estudios de suelos, diseño arquitectónico y planificación de obra, hasta su ejecución y entrega para apertura en agosto de 2026. Ahora estamos adecuando el espacio para una peluquería y spa canino."
+    },
+    {
+      id: "tiffany", grupo: "futuro", tipo: "Centro empresarial", titular: "Futuro: Tiffany Business Center en Buenaventura",
+      titulo: "Tiffany Business Center", ciudad: "Buenaventura", fechas: "",
+      foto: "img/tiffany-torre.webp", alt: "Render nocturno de la torre Tiffany Business Center",
+      resumen: "Edificio de 12 pisos proyectado en Buenaventura.",
+      detalle: "Edificio de 12 pisos proyectado en la Cra. 4 con 7B esquina, en Buenaventura, Valle del Cauca, donde convergen las más importantes actividades comerciales, financieras y corporativas de la ciudad."
+    }
+  ],
+
+  servicios: [
+    ["Ejecución de obras", "Obras civiles y proyectos de infraestructura."],
+    ["Remodelaciones", "Mejoras y adecuaciones de hogares y empresas."],
+    ["Reparaciones locativas", "Intervenciones en inmuebles en uso."],
+    ["Mantenimiento", "Cuidado de las instalaciones de tu hogar o empresa."]
+  ],
+
+  /* Logos en blanco (img/marcas/). Ancho y alto a la vista, igualados a ojo para que pesen parecido. */
+  marcas: [
+    { nombre: "Corona", logo: "corona.svg", ancho: 162, alto: 25 },
+    { nombre: "Alfa", logo: "alfa.svg", ancho: 132, alto: 38 },
+    { nombre: "Impadoc", logo: "impadoc.png", ancho: 181, alto: 24 },
+    { nombre: "Ospina y Asociados", logo: "ospina.png", ancho: 144, alto: 52 },
+    { nombre: "Etercoat", logo: "etercoat.png", ancho: 156, alto: 27 },
+    { nombre: "Sika", logo: "sika.png", ancho: 80, alto: 70 },
+    { nombre: "Pintuco", logo: "pintuco.png", ancho: 138, alto: 60 }
+  ]
+};
+
+/* Solo hay tres estados; cada proyecto toma el suyo de su grupo */
+window.HELICO.proyectos.forEach(p => p.estado = { ejecutados: "Ejecutado", "en-curso": "En curso", futuro: "Futuro" }[p.grupo]);

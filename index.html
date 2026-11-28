@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helico Grupo · Construcción y ferretería en Colombia</title>
+  <meta name="description" content="Helico Grupo: constructora y ferretería, dos empresas hermanas. Obras, materiales y alquiler de maquinaria y equipos.">
+  <link rel="icon" href="img/favicon.png">
+  <script src="js/tema.js?v=49"></script>
+  <link rel="stylesheet" href="css/tokens.css?v=49">
+  <link rel="stylesheet" href="css/estilos.css?v=49">
+</head>
+<body data-pagina="inicio">
+<main id="contenido">
+
+  <section class="hero hero--video">
+    <img class="hero__foto" src="img/portada-video.webp" alt="" fetchpriority="high">
+    <div class="contenedor hero__rejilla">
+      <div class="hero__texto">
+        <h1>Construimos con calidad</h1>
+        <p>Desde 2014 ejecutamos obras, remodelaciones y mantenimiento para el sector público y privado, a nivel nacional.</p>
+        <span data-boton="proyectos.html">Ver proyectos</span>
+      </div>
+      <aside class="destacado" data-destacado aria-label="Obras destacadas"></aside>
+    </div>
+  </section>
+
+  <section class="seccion" id="grupo">
+    <div class="columna columna--logo">
+      <img class="columna__logo" src="img/logo-grupo.png" data-claro="img/logo-grupo-claro.png" alt="Helico Grupo. Nuestra calidad, tu felicidad" width="561" height="831">
+      <p class="antetitulo">Helico Grupo</p>
+      <h2>Tu obra, bien acompañada</h2>
+      <p>Ya sea una casa, un local o un proyecto público, tenemos quien lo construya y quien lo abastezca.</p>
+    </div>
+    <div class="contenedor pares empresas separado">
+      <div>
+        <h3>Helico Construcciones S.A.S.</h3>
+        <p>Construimos, remodelamos y mantenemos tu inmueble.</p>
+        <span data-boton="constructora.html#nosotros">Conocer la constructora</span>
+      </div>
+      <div>
+        <h3>Helico Ferreterías y Equipos S.A.S.</h3>
+        <p>Encuentra materiales o alquila el equipo que te falta.</p>
+        <span data-boton="ferreteria.html">Conocer la ferretería</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--alterna">
+    <div class="contenedor">
+      <div class="encabezado">
+        <div><p class="antetitulo">Constructora</p><h2>De una reparación a una obra completa</h2></div>
+        <p>Atendemos hogares, empresas y entidades públicas con personal calificado y materiales certificados.</p>
+      </div>
+      <ul class="filas" data-servicios></ul>
+    </div>
+  </section>
+
+  <section class="seccion carrusel" aria-labelledby="t-proyectos">
+    <div class="contenedor encabezado">
+      <div><p class="antetitulo">Proyectos</p><h2 id="t-proyectos">Obras que hablan por nosotros</h2></div>
+    </div>
+    <ul class="carrusel__pista" data-tarjetas></ul>
+    <div class="contenedor carrusel__controles">
+      <button type="button" aria-label="Proyecto anterior" data-flecha></button>
+      <div class="carrusel__deslizador">
+        <span class="carrusel__pulgar" aria-hidden="true"><i></i><i></i></span>
+        <input type="range" class="carrusel__barra" aria-label="Recorrer proyectos" min="0" step="any" value="0">
+      </div>
+      <button type="button" aria-label="Proyecto siguiente" data-flecha></button>
+    </div>
+  </section>
+
+  <section class="cubierta">
+    <img src="img/obra-escombros.webp" alt="" loading="lazy">
+    <div class="contenedor">
+      <p class="antetitulo">Seguridad y ambiente</p>
+      <h2>Cuidamos a la gente y el entorno</h2>
+      <p>Seguridad y salud en el trabajo con contratista SISO, punto ecológico en cada obra y escombros enviados a escombreras certificadas.</p>
+      <span data-boton="constructora.html#seguridad">Cómo trabajamos</span>
+    </div>
+  </section>
+
+  <section class="seccion" data-linea="ferreteria">
+    <div class="bloque bloque--inverso">
+      <div class="bloque__media"><img src="img/equipo-minicargador.webp" alt="Minicargador sobre grava junto a una edificación" loading="lazy"></div>
+      <div class="bloque__texto">
+        <p class="antetitulo">Ferretería</p>
+        <h2>Materiales y equipos para tu obra</h2>
+        <p>Contar con herramientas, maquinaria y equipos adecuados permite optimizar los procesos constructivos, mejorar la eficiencia y responder a las exigencias de cada obra.</p>
+        <span data-boton="ferreteria.html">Ver la ferretería</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--alterna">
+    <div class="contenedor centrado-movil">
+      <p class="antetitulo">Materiales certificados</p>
+      <h2>Algunas marcas que usamos</h2>
+      <ul class="marcas" data-marcas></ul>
+    </div>
+  </section>
+
+  <section data-cierre="contacto.html" data-accion="Contáctanos">Hablemos de tu próximo proyecto</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script src="js/datos.js?v=49"></script>
+<script src="js/sitio.js?v=49"></script>
+</body>
+</html>

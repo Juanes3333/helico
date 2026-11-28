@@ -1,0 +1,75 @@
+/* Helico Grupo — design tokens (dark premium). Colores derivados del degradado del logo; no modificar. */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Marca (muestreados del logo) */
+  --brand-amber:   #DCAE4B;
+  --brand-rose:    #C37670;
+  --brand-magenta: #AB0F6E;
+  --brand-crimson: #B21221;
+  --brand-gradient: linear-gradient(180deg, #DCAE4B 0%, #C37670 40%, #AB0F6E 68%, #B21221 100%);
+  --brand-gradient-h: linear-gradient(90deg, #DCAE4B 0%, #C37670 35%, #AB0F6E 68%, #B21221 100%);
+
+  /* Neutros oscuros con matiz cálido */
+  --bg:         #0C0A0D;
+  --surface:    #16131A;
+  --surface-2:  #1F1B24;
+  --border:     #2D2833;
+  --text:       #F6F2EE;   /* 17.7:1 sobre bg */
+  --text-muted: #ABA2AA;   /*  8.0:1 sobre bg */
+
+  /* Roles */
+  --accent:        var(--brand-amber);   /* links, números, énfasis: 9.6:1 sobre bg */
+  --cta-bg:        var(--brand-magenta); /* texto blanco: 6.9:1 */
+  --cta-bg-end:    var(--brand-crimson); /* texto blanco: 7.0:1 */
+  --on-cta:        #FFFFFF;
+  --focus-ring:    var(--brand-amber);
+
+  /* Rosa/rojo aclarados SOLO para texto o iconos sobre fondo oscuro (>=5:1) */
+  --magenta-text:  #E0489E;
+  --crimson-text:  #E5484D;
+
+  /* Semánticos */
+  --success: #3FB27F;
+  --warning: #DCAE4B;
+  --error:   #E5484D;
+
+  /* Tipografía */
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --fs-display: clamp(2.75rem, 6vw, 5rem);
+  --fs-h1: clamp(2.25rem, 4.5vw, 3.5rem);
+  --fs-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --fs-h3: 1.375rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --lh-body: 1.6;
+  --lh-heading: 1.05;
+
+  /* Espaciado (base 8) */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 16px; --space-4: 24px;
+  --space-5: 32px; --space-6: 48px; --space-7: 64px; --space-8: 96px;
+
+  /* Forma: ángulos rectos con esquina mínima; eco de las barras del logo */
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: 24px;
+
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 450ms;
+}
+
+/* Línea de negocio: se distingue por el extremo del degradado, sin cambiar colores */
+[data-linea="construccion"] { --line-accent: var(--brand-crimson); --line-gradient: linear-gradient(90deg, #AB0F6E, #B21221); --line-text: var(--crimson-text); }
+[data-linea="ferreteria"]      { --line-accent: var(--brand-amber);   --line-gradient: linear-gradient(90deg, #DCAE4B, #C37670); --line-text: var(--brand-amber); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; --dur-slow: 0ms; }
+}
