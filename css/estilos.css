@@ -81,6 +81,10 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .cabecera__logo img { grid-area: 1 / 1; width: 180px; height: auto; transition: opacity 300ms; }
 .cabecera__logo img + img, .clara .cabecera__logo img { opacity: 0; }
 .clara .cabecera__logo img + img { opacity: 1; }
+/* Eslogan junto al logo: texto real para que se lea; toma el color de la barra */
+.cabecera__lema { margin-left: 18px; padding-left: 18px; border-left: 2px solid var(--brand-amber); font-size: .75rem; font-weight: 600; line-height: 1.6; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
+.cabecera.clara .cabecera__lema { border-color: var(--brand-magenta); }
+@media (max-width: 1199.98px) { .cabecera__lema { margin-left: 12px; padding-left: 12px; font-size: .625rem; letter-spacing: .06em; } }
 .cabecera nav ul { display: flex; gap: 8px; }
 .cabecera__enlace { display: flex; align-items: center; height: 48px; padding: 0 20px; font-size: .875rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; transition: background-color 300ms; }
 .cabecera__enlace[aria-current] { color: var(--accent); }
@@ -287,11 +291,23 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
 .bloque__media.planta img { object-fit: contain; }
 .separado { margin-top: 96px; }
 .fichas { margin-top: 48px; }
-.galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+/* Tira horizontal: tres a la vista en escritorio; las flechas (sitio.js) y el dedo pasan las demás */
+.galeria { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 48px) / 3); gap: 24px; margin-top: 56px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.galeria::-webkit-scrollbar { display: none; }
+.galeria figure { min-width: 0; scroll-snap-align: start; }
+.galeria .sinfoto { height: auto; aspect-ratio: 4 / 3; }
+.galeria--vertical .sinfoto { aspect-ratio: 9 / 16; }
+.galeria__controles { justify-content: center; margin-top: 16px; }
+.galeria__controles[hidden] { display: none; }
+.galeria__controles button[aria-disabled="true"] { opacity: .3; cursor: default; color: var(--text); }
 .galeria img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-lg); }
 .galeria video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--surface-2); }
 .galeria--vertical img, .galeria--vertical video { aspect-ratio: 9 / 16; }
-.fichas > .galeria { margin-block: 0 64px; }
+/* Las verticales van de a cuatro en escritorio: así foto y flechas caben en la pantalla */
+@media (min-width: 1024px) { .galeria--vertical { grid-auto-columns: calc((100% - 72px) / 4); } }
+.fichas > .galeria { margin-top: 0; }
+.fichas > .galeria__controles { margin-bottom: 64px; }
+.fichas > .galeria:has(+ .galeria__controles[hidden]) { margin-bottom: 64px; }
 .galeria figcaption { margin-top: 12px; font-size: .875rem; color: var(--text-muted); }
 
 /* Cierre: único uso protagonista del degradado */
@@ -326,9 +342,14 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
 @media (max-width: 1023.98px) {
   :root { --alto: 72px; }
 
-  .cabecera__logo img { width: 150px; }
+  .cabecera__logo { flex: none; }
+  .cabecera__logo img { width: clamp(104px, 30vw, 150px); }
+  .cabecera__lema { margin-left: 6px; padding-left: 6px; font-size: .5625rem; letter-spacing: .02em; }
+  @media (min-width: 375px) { .cabecera__lema { font-size: .625rem; letter-spacing: 0; } }
+  @media (min-width: 480px) { .cabecera__lema { margin-left: 12px; padding-left: 12px; font-size: .625rem; letter-spacing: .06em; } }
+  :root:not([data-tema="claro"]) .cabecera.clara .cabecera__lema { border-color: var(--brand-amber); }
   .cabecera__tema { order: 0; margin: 0 8px 0 auto; }
-  .cabecera__menu { position: relative; display: block; width: 48px; height: 48px; border: 0; background: rgb(246 242 238 / .14); color: inherit; cursor: pointer; }
+  .cabecera__menu { position: relative; flex: none; display: block; width: 48px; height: 48px; border: 0; background: rgb(246 242 238 / .14); color: inherit; cursor: pointer; }
   .cabecera.clara .cabecera__menu { background: var(--claro-superficie); }
   .cabecera.menu-abierto .cabecera__menu { background: var(--degradado-cta); color: var(--on-cta); }
   .cabecera__menu span { position: absolute; left: 13px; width: 22px; height: 2px; background: currentColor; transition: transform 300ms var(--ease-out), opacity 150ms; }
@@ -371,6 +392,7 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
   .destacado { flex: none; width: 100%; max-width: 520px; }
 
   .seccion { padding-block: 96px; }
+  .galeria { grid-auto-columns: calc((100% - 24px) / 2); }
   .encabezado { grid-template-columns: 1fr; gap: 20px; margin-bottom: 40px; }
   .columna > .barras { display: none; }
   .columna--logo { display: flex; width: min(100% - 48px, 800px); }
@@ -401,6 +423,7 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
 /* ---------- Menos de 768 px ---------- */
 @media (max-width: 767.98px) {
   body { font-size: 1rem; }
+  .cabecera__tema { margin-right: 0; }
   h1 { font-size: clamp(3rem, 15vw, 3.75rem); }
   h2 { font-size: 2.5rem; }
   h3 { font-size: 2rem; }
@@ -423,7 +446,8 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
   .tarjeta__info strong { font-size: 1.75rem; }
   .cubierta { min-height: 520px; padding-block: 96px 64px; }
   .cierre { padding-block: 80px; }
-  .servicios, .galeria { grid-template-columns: minmax(0, 1fr); }
+  .servicios { grid-template-columns: minmax(0, 1fr); }
+  .galeria { grid-auto-columns: 85%; gap: 16px; } /* asoma la siguiente: se nota que hay más */
   .mapa { min-height: 380px; }
   .pares > div { padding: 28px; }
   .pares p:last-child { font-size: 1.5rem; }
@@ -435,6 +459,9 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
   .pie { padding-top: 56px; }
   .pie__rejilla { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
+
+/* En pantallas muy angostas no cabe sin dejar el logo ilegible */
+@media (max-width: 359.98px) { .cabecera__lema { display: none; } .cabecera__logo img { width: 150px; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

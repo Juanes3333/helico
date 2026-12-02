@@ -36,13 +36,17 @@ window.HELICO = {
     {
       id: "universidad", grupo: "ejecutados", tipo: "Obra educativa", titular: "Obras de los bloques 1 y 2 de una universidad en Buenaventura",
       titulo: "Universidad en Buenaventura", ciudad: "Buenaventura", fechas: "2018 – 2025",
-      resumen: "Obras de los bloques 1 y 2 de una institución educativa.",
-      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
+      resumen: "Obras de los bloques 1 y 2 de una institución educativa y una vía dentro del campus.",
+      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. Dentro del campus también construimos una vía interna. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
       foto: "img/universidad-1.webp", alt: "Vista aérea de los edificios del campus rodeados de selva", foco: "30% 60%",
+      /* Para poner una foto de la vía, cambiar un { pendiente } por { foto, alt, pie } */
       galeria: [
+        { pendiente: "Foto de la vía pendiente", pie: "Vía interna del campus" },
+        { pendiente: "Foto de la vía pendiente", pie: "Vía interna del campus" },
+        { pendiente: "Foto de la vía pendiente", pie: "Vía interna del campus" },
         { foto: "img/universidad-2.webp", alt: "Vista aérea del conjunto de edificios del campus", pie: "Vista aérea del campus" },
         { foto: "img/universidad-3.webp", alt: "Vista aérea cercana de las cubiertas y patios del campus", pie: "Vista aérea del campus" },
-        { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso, la vía interna y el entorno del campus", pie: "Vista aérea del campus" }
+        { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso y el entorno del campus", pie: "Vista aérea del campus" }
       ]
     },
     {
@@ -53,7 +57,10 @@ window.HELICO = {
       galeria: [
         { video: "img/obra-cali-video-1.mp4", foto: "img/obra-cali-video-1.webp", alt: "Recorrido por la obra: piscina cercada y movimiento de tierra", pie: "Recorrido de obra" },
         { video: "img/obra-cali-video-2.mp4", foto: "img/obra-cali-video-2.webp", alt: "Recorrido por la zona de piscina y terraza", pie: "Recorrido de obra" },
-        { foto: "img/obra-cali-2.webp", alt: "Vista elevada de la piscina y el muro perimetral", pie: "Avance de obra" }
+        { foto: "img/obra-cali-2.webp", alt: "Vista elevada de la piscina y el muro perimetral", pie: "Avance de obra" },
+        { foto: "img/obra-cali-3.webp", alt: "Vista desde la escalera de la piscina y la terraza cubierta", pie: "Avance de obra" },
+        { foto: "img/obra-cali-4.webp", alt: "Placa de concreto junto a la piscina y el muro perimetral", pie: "Avance de obra" },
+        { foto: "img/obra-cali-5.webp", alt: "Piscina, zona dura y muro junto a un campo verde", pie: "Avance de obra" }
       ],
       resumen: "Remodelaciones, mejoras y adecuaciones del lugar.",
       detalle: "Ejecutamos remodelaciones, mejoras y adecuaciones del lugar."
@@ -65,7 +72,9 @@ window.HELICO = {
       galeria: [
         { foto: "img/local-2.webp", alt: "Interior del local con ventanales hacia la calle", pie: "Local entregado" },
         { foto: "img/local-3.webp", alt: "Salón del local con estanterías metálicas", pie: "Local entregado" },
-        { foto: "img/local-5.webp", alt: "Salón interior con persiana metálica y luz de techo", pie: "Local entregado" }
+        { foto: "img/local-5.webp", alt: "Salón interior con persiana metálica y luz de techo", pie: "Local entregado" },
+        { foto: "img/local-6.webp", alt: "Cuarto pintado de blanco con lavadero y estibas apiladas", pie: "Interior terminado" },
+        { foto: "img/local-7.webp", alt: "Frente del local abierto durante la obra, con bultos en el piso", pie: "Durante la obra" }
       ],
       resumen: "Local comercial para mascotas, ahora en adecuación para peluquería y spa canino.",
       detalle: "Lideramos el local comercial para mascotas desde la etapa inicial, con estudios de suelos, diseño arquitectónico y planificación de obra, hasta su ejecución y entrega para apertura en agosto de 2026. Ahora estamos adecuando el espacio para una peluquería y spa canino."

@@ -20,8 +20,9 @@
     `<div class="sinfoto" role="img" aria-label="${nota}">${barras}<small>${nota}</small></div>`;
   const media = p => p.foto ? `<img src="${p.foto}" alt="${p.alt}"${p.foco ? ` style="object-position: ${p.foco}"` : ""} loading="lazy">` : sinFoto();
   /* Fotos y videos de una obra, debajo de su ficha */
-  const galeria = p => !p.galeria ? "" : `<div class="contenedor galeria ${p.vertical ? "galeria--vertical" : ""}">${p.galeria.map(g => `<figure>${g.video
-    ? `<video src="${g.video}" poster="${g.foto}" aria-label="${g.alt}" ${g.sonido ? "data-sonido" : "muted loop"} playsinline controls preload="none"></video>`
+  const galeria = p => !p.galeria ? "" : `<div class="contenedor galeria ${p.vertical ? "galeria--vertical" : ""}">${p.galeria.map(g => `<figure>${
+    g.pendiente ? sinFoto(g.pendiente)
+    : g.video ? `<video src="${g.video}" poster="${g.foto}" aria-label="${g.alt}" ${g.sonido ? "data-sonido" : "muted loop"} playsinline controls preload="none"></video>`
     : `<img src="${g.foto}" alt="${g.alt}" loading="lazy">`}<figcaption>${g.pie}</figcaption></figure>`).join("")}</div>`;
 
   /* ---------- Encabezado ---------- */
@@ -74,6 +75,7 @@
         <img src="img/logo-barra.png" alt="Helico Grupo, inicio" width="180" height="62">
         <img src="img/logo-barra-claro.png" alt="" width="180" height="62">
       </a>
+      <p class="cabecera__lema">Nuestra calidad,<br>tu felicidad</p>
       <button type="button" class="cabecera__tema"></button>
       <button type="button" class="cabecera__menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú"><span></span><span></span><span></span></button>
       <nav id="menu-principal" aria-label="Principal"><p class="menu__rotulo">Navegación</p><ul>
@@ -251,6 +253,39 @@
           </dl>
         </div>
       </article>${galeria(p)}`).join("");
+  });
+
+  /* Cada galería es una tira que se pasa con el dedo o con las flechas, una foto a la vez. Sin avance
+     automático (hay videos con sonido). Las flechas solo salen si no caben todas */
+  $$(".galeria").forEach(tira => {
+    tira.insertAdjacentHTML("afterend", `<div class="contenedor carrusel__controles galeria__controles">${
+      ["Foto anterior", "Foto siguiente"].map(t => `<button type="button" aria-label="${t}">${flecha}</button>`).join("")}</div>`);
+    const controles = tira.nextElementSibling, [atras, adelante] = controles.children;
+    let meta = null;
+    const pintar = () => {
+      const fin = tira.scrollWidth - tira.clientWidth, x = meta ?? tira.scrollLeft;
+      controles.hidden = fin < 2;
+      /* aria-disabled y no disabled: el botón no pierde el foco del teclado al llegar al extremo */
+      atras.setAttribute("aria-disabled", x < 2);
+      adelante.setAttribute("aria-disabled", x > fin - 2);
+    };
+    const ir = sentido => {
+      const [a, b] = tira.children, paso = b.offsetLeft - a.offsetLeft;
+      const fin = tira.scrollWidth - tira.clientWidth;
+      meta = Math.max(0, Math.min(fin, (Math.round((meta ?? tira.scrollLeft) / paso) + sentido) * paso));
+      const llegar = () => { tira.style.scrollSnapType = ""; meta = null; pintar(); };
+      if (!gsap || sinMovimiento) { tira.scrollLeft = meta; llegar(); return; }
+      tira.style.scrollSnapType = "none"; /* el ajuste del navegador pelea con la animación */
+      const giro = gsap.to(tira, { scrollLeft: meta, duration: .6, ease: "power2.inOut", overwrite: true, onComplete: llegar });
+      /* Respaldo: si el navegador dibuja muy pocos cuadros, el movimiento igual termina */
+      setTimeout(() => giro.progress(1), 1200);
+      pintar();
+    };
+    atras.addEventListener("click", () => ir(-1));
+    adelante.addEventListener("click", () => ir(1));
+    tira.addEventListener("scroll", pintar, { passive: true });
+    new ResizeObserver(pintar).observe(tira);
+    pintar();
   });
 
   /* Los videos se reproducen solo a la vista; si la persona los pausa, se respeta */
