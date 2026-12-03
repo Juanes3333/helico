@@ -23,7 +23,7 @@
   const galeria = p => !p.galeria ? "" : `<div class="contenedor galeria ${p.vertical ? "galeria--vertical" : ""}">${p.galeria.map(g => `<figure>${
     g.pendiente ? sinFoto(g.pendiente)
     : g.video ? `<video src="${g.video}" poster="${g.foto}" aria-label="${g.alt}" ${g.sonido ? "data-sonido" : "muted loop"} playsinline controls preload="none"></video>`
-    : `<img src="${g.foto}" alt="${g.alt}" loading="lazy">`}<figcaption>${g.pie}</figcaption></figure>`).join("")}</div>`;
+    : media(g)}<figcaption>${g.pie}</figcaption></figure>`).join("")}</div>`;
 
   /* ---------- Encabezado ---------- */
   const menu = [
@@ -50,7 +50,7 @@
       bajada: "Obras ejecutadas, en curso y futuras.", cta: "Ver todos los proyectos",
       enlaces: [
         ["proyectos.html#ejecutados", "Ejecutados", "Hotel y universidad.", "hotel-1"],
-        ["proyectos.html#en-curso", "En curso", "Dos obras en Cali.", "obra-cali-1"],
+        ["proyectos.html#en-curso", "En curso", "Dos obras en Cali.", "obra-cali-6"],
         ["proyectos.html#futuro", "Futuro", "Tiffany Business Center.", "tiffany-torre"]
       ]
     },

@@ -39,37 +39,37 @@ window.HELICO = {
       resumen: "Obras de los bloques 1 y 2 de una institución educativa y una vía dentro del campus.",
       detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. Dentro del campus también construimos una vía interna. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
       foto: "img/universidad-1.webp", alt: "Vista aérea de los edificios del campus rodeados de selva", foco: "30% 60%",
-      /* Para poner una foto de la vía, cambiar un { pendiente } por { foto, alt, pie } */
       galeria: [
-        { pendiente: "Foto de la vía pendiente", pie: "Vía interna del campus" },
-        { pendiente: "Foto de la vía pendiente", pie: "Vía interna del campus" },
-        { pendiente: "Foto de la vía pendiente", pie: "Vía interna del campus" },
+        { foto: "img/universidad-via-1.webp", alt: "Vía en concreto entre vegetación", pie: "Vía interna del campus", foco: "50% 55%" },
+        { foto: "img/universidad-via-2.webp", alt: "Volqueta descargando material sobre el trazado de la vía", pie: "Vía interna durante la obra", foco: "50% 65%" },
         { foto: "img/universidad-2.webp", alt: "Vista aérea del conjunto de edificios del campus", pie: "Vista aérea del campus" },
         { foto: "img/universidad-3.webp", alt: "Vista aérea cercana de las cubiertas y patios del campus", pie: "Vista aérea del campus" },
         { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso y el entorno del campus", pie: "Vista aérea del campus" }
       ]
     },
     {
-      id: "obra-cali", grupo: "en-curso", tipo: "Remodelación y adecuación", titular: "En curso: remodelaciones y adecuaciones en Cali",
-      titulo: "Obra en Cali", ciudad: "Cali", fechas: "",
-      foto: "img/obra-cali-1.webp", alt: "Piscina y terraza cubierta de la obra en Cali", foco: "50% 52%",
+      id: "obra-cali", grupo: "en-curso", tipo: "Vivienda de lujo y domótica", titular: "En curso: casa de lujo con domótica en Cali",
+      titulo: "Casa de lujo en Cali", ciudad: "Cali", fechas: "",
+      foto: "img/obra-cali-6.webp", alt: "Piscina, terraza cubierta y muro perimetral de la casa en Cali", foco: "62% 70%",
       vertical: true,
       galeria: [
         { video: "img/obra-cali-video-1.mp4", foto: "img/obra-cali-video-1.webp", alt: "Recorrido por la obra: piscina cercada y movimiento de tierra", pie: "Recorrido de obra" },
         { video: "img/obra-cali-video-2.mp4", foto: "img/obra-cali-video-2.webp", alt: "Recorrido por la zona de piscina y terraza", pie: "Recorrido de obra" },
-        { foto: "img/obra-cali-2.webp", alt: "Vista elevada de la piscina y el muro perimetral", pie: "Avance de obra" },
+        { foto: "img/obra-cali-1.webp", alt: "Piscina y terraza cubierta vistas desde la zona dura", pie: "Avance de obra" },
         { foto: "img/obra-cali-3.webp", alt: "Vista desde la escalera de la piscina y la terraza cubierta", pie: "Avance de obra" },
         { foto: "img/obra-cali-4.webp", alt: "Placa de concreto junto a la piscina y el muro perimetral", pie: "Avance de obra" },
         { foto: "img/obra-cali-5.webp", alt: "Piscina, zona dura y muro junto a un campo verde", pie: "Avance de obra" }
       ],
-      resumen: "Remodelaciones, mejoras y adecuaciones del lugar.",
-      detalle: "Ejecutamos remodelaciones, mejoras y adecuaciones del lugar."
+      resumen: "Casa de lujo con adecuación de domótica.",
+      detalle: "Desarrollamos una casa con acabados de lujo y domótica."
     },
     {
       id: "local-comercial", grupo: "en-curso", tipo: "Desarrollo integral y adecuación", titular: "En curso: local comercial y spa canino para mascotas en Cali",
       titulo: "Local y spa canino", ciudad: "Cali", fechas: "Desde abril 2026",
       foto: "img/local-1.webp", alt: "Interior del local, con muro verde y luces de riel",
       galeria: [
+        { foto: "img/local-8.webp", alt: "Muro en listones de madera y muro verde con el aviso del local y luces de riel", pie: "Local entregado" },
+        { foto: "img/local-9.webp", alt: "Muro verde central con el aviso del local, aire acondicionado y luces de riel", pie: "Local entregado" },
         { foto: "img/local-2.webp", alt: "Interior del local con ventanales hacia la calle", pie: "Local entregado" },
         { foto: "img/local-3.webp", alt: "Salón del local con estanterías metálicas", pie: "Local entregado" },
         { foto: "img/local-5.webp", alt: "Salón interior con persiana metálica y luz de techo", pie: "Local entregado" },

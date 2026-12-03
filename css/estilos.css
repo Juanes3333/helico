@@ -287,8 +287,6 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
 .lista { display: flex; flex-direction: column; gap: 12px; }
 .lista li { padding-left: 20px; border-left: 3px solid var(--accent); font-size: 1rem; }
 
-.planta { padding: 24px; background: #fff; border-radius: var(--radius-lg); }
-.bloque__media.planta img { object-fit: contain; }
 .separado { margin-top: 96px; }
 .fichas { margin-top: 48px; }
 /* Tira horizontal: tres a la vista en escritorio; las flechas (sitio.js) y el dedo pasan las demás */
@@ -453,7 +451,6 @@ html:not(.gsap) .destacado__punto[aria-current="true"] i { opacity: 1; }
   .pares p:last-child { font-size: 1.5rem; }
   .marcas { justify-content: center; gap: 32px 40px; margin-top: 40px; }
   .marcas img { zoom: .8; }
-  .planta { padding: 8px; }
   .datos dd { font-size: 1.5rem; overflow-wrap: anywhere; }
 
   .pie { padding-top: 56px; }
