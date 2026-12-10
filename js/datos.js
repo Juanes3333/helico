@@ -36,19 +36,27 @@ window.HELICO = {
     {
       id: "universidad", grupo: "ejecutados", tipo: "Obra educativa", titular: "Obras de los bloques 1 y 2 de una universidad en Buenaventura",
       titulo: "Universidad en Buenaventura", ciudad: "Buenaventura", fechas: "2018 – 2025",
-      resumen: "Obras de los bloques 1 y 2 de una institución educativa y una vía dentro del campus.",
-      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. Dentro del campus también construimos una vía interna. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
+      resumen: "Obras de los bloques 1 y 2 de una institución educativa.",
+      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
       foto: "img/universidad-1.webp", alt: "Vista aérea de los edificios del campus rodeados de selva", foco: "30% 60%",
       galeria: [
-        { foto: "img/universidad-via-1.webp", alt: "Vía en concreto entre vegetación", pie: "Vía interna del campus", foco: "50% 55%" },
-        { foto: "img/universidad-via-2.webp", alt: "Volqueta descargando material sobre el trazado de la vía", pie: "Vía interna durante la obra", foco: "50% 65%" },
         { foto: "img/universidad-2.webp", alt: "Vista aérea del conjunto de edificios del campus", pie: "Vista aérea del campus" },
         { foto: "img/universidad-3.webp", alt: "Vista aérea cercana de las cubiertas y patios del campus", pie: "Vista aérea del campus" },
         { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso y el entorno del campus", pie: "Vista aérea del campus" }
       ]
     },
     {
-      id: "obra-cali", grupo: "en-curso", tipo: "Vivienda de lujo y domótica", titular: "En curso: casa de lujo con domótica en Cali",
+      id: "via-universidad", grupo: "ejecutados", tipo: "Obra vial", titular: "Vía interna de una universidad en Buenaventura",
+      titulo: "Vía interna universitaria", ciudad: "Buenaventura", fechas: "",
+      resumen: "Construcción de una vía dentro del campus de una institución educativa.",
+      detalle: "Construimos una vía interna en concreto dentro del campus de una institución educativa en Buenaventura.",
+      foto: "img/universidad-via-1.webp", alt: "Vía en concreto entre vegetación", foco: "50% 55%",
+      galeria: [
+        { foto: "img/universidad-via-2.webp", alt: "Volqueta descargando material sobre el trazado de la vía", pie: "Vía durante la obra", foco: "50% 65%" }
+      ]
+    },
+    {
+      id: "obra-cali", grupo: "en-curso", tipo: "Vivienda de lujo y automatización electrónica", titular: "En curso: casa de lujo con automatización electrónica en Cali",
       titulo: "Casa de lujo en Cali", ciudad: "Cali", fechas: "",
       foto: "img/obra-cali-6.webp", alt: "Piscina, terraza cubierta y muro perimetral de la casa en Cali", foco: "62% 70%",
       vertical: true,
@@ -60,8 +68,8 @@ window.HELICO = {
         { foto: "img/obra-cali-4.webp", alt: "Placa de concreto junto a la piscina y el muro perimetral", pie: "Avance de obra" },
         { foto: "img/obra-cali-5.webp", alt: "Piscina, zona dura y muro junto a un campo verde", pie: "Avance de obra" }
       ],
-      resumen: "Casa de lujo con adecuación de domótica.",
-      detalle: "Desarrollamos una casa con acabados de lujo y domótica."
+      resumen: "Casa de lujo con automatización electrónica.",
+      detalle: "Desarrollamos una casa con acabados de lujo y automatización electrónica de sus espacios."
     },
     {
       id: "local-comercial", grupo: "en-curso", tipo: "Desarrollo integral y adecuación", titular: "En curso: local comercial y spa canino para mascotas en Cali",

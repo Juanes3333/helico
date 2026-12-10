@@ -49,7 +49,7 @@
       id: "proyectos", texto: "Proyectos", titulo: "Nuestras obras",
       bajada: "Obras ejecutadas, en curso y futuras.", cta: "Ver todos los proyectos",
       enlaces: [
-        ["proyectos.html#ejecutados", "Ejecutados", "Hotel y universidad.", "hotel-1"],
+        ["proyectos.html#ejecutados", "Ejecutados", "Hotel, universidad y vía.", "hotel-1"],
         ["proyectos.html#en-curso", "En curso", "Dos obras en Cali.", "obra-cali-6"],
         ["proyectos.html#futuro", "Futuro", "Tiffany Business Center.", "tiffany-torre"]
       ]
