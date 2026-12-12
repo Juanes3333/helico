@@ -6,7 +6,7 @@ window.HELICO = {
   portada: ["img/portada-1.mp4", "img/portada-2.mp4", "img/portada-3.mp4"],
 
   /* Brochure (PDF o enlace). Pegar aquí la URL cuando exista; mientras esté vacía no se muestra nada. */
-  brochure: { url: "" },
+  brochure: { url: "https://example.com/brochure-helico.pdf" },
 
   contacto: {
     direccion: "Cra 64a # 5 - 75, Cali, Colombia",
