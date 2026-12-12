@@ -49,8 +49,8 @@
       id: "proyectos", texto: "Proyectos", titulo: "Nuestras obras",
       bajada: "Obras ejecutadas, en curso y futuras.", cta: "Ver todos los proyectos",
       enlaces: [
-        ["proyectos.html#ejecutados", "Ejecutados", "Hotel, universidad y vía.", "hotel-1"],
-        ["proyectos.html#en-curso", "En curso", "Dos obras en Cali.", "obra-cali-6"],
+        ["proyectos.html#ejecutados", "Ejecutados", "Universidad con su vía y hotel.", "hotel-1"],
+        ["proyectos.html#en-curso", "En curso", "Obras en Cali.", "obra-cali-6"],
         ["proyectos.html#futuro", "Futuro", "Tiffany Business Center.", "tiffany-torre"]
       ]
     },
@@ -205,6 +205,8 @@
   const c = D.contacto;
   const columnas = menu.filter(m => m.enlaces).map(m =>
     `<div><h2><a href="${m.id}.html">${m.texto}</a></h2><ul>${m.enlaces.map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join("")}</ul></div>`).join("");
+  const brochure = D.brochure && D.brochure.url
+    ? `<li><a href="${D.brochure.url}" target="_blank" rel="noopener">Descargar brochure</a></li>` : "";
   const pie = document.createElement("footer");
   pie.className = "pie";
   pie.innerHTML = `<div class="contenedor">
@@ -216,6 +218,7 @@
         ${c.telefonos.map(t => `<li><a href="tel:${t.enlace}">${t.texto}</a></li>`).join("")}
         <li><a href="mailto:${c.correo}">${c.correo}</a></li>
         <li><a href="${c.instagram.url}" target="_blank" rel="noopener">Instagram ${c.instagram.texto}</a></li>
+        ${brochure}
       </ul></div>
     </div>
     <p class="pie__legal">© ${new Date().getFullYear()} Helico Grupo. Todos los derechos reservados.</p>
@@ -698,7 +701,8 @@
     <div><dt>Dirección</dt><dd>${c.direccion}</dd></div>
     <div><dt>Teléfonos</dt>${c.telefonos.map(t => `<dd><a href="tel:${t.enlace}">${t.texto}</a></dd>`).join("")}</div>
     <div><dt>Correo</dt><dd><a href="mailto:${c.correo}">${c.correo}</a></dd></div>
-    <div><dt>Instagram</dt><dd><a href="${c.instagram.url}" target="_blank" rel="noopener">${c.instagram.texto}</a></dd></div>`);
+    <div><dt>Instagram</dt><dd><a href="${c.instagram.url}" target="_blank" rel="noopener">${c.instagram.texto}</a></dd></div>
+    ${D.brochure && D.brochure.url ? `<div><dt>Brochure</dt><dd><a href="${D.brochure.url}" target="_blank" rel="noopener">Descargar brochure</a></dd></div>` : ""}`);
 
   /* El contenido se genera aquí, así que el ancla se aplica después */
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();

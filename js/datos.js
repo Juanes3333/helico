@@ -5,6 +5,9 @@ window.HELICO = {
      está en index.html. Provisionales: confirmar permisos antes de publicar. */
   portada: ["img/portada-1.mp4", "img/portada-2.mp4", "img/portada-3.mp4"],
 
+  /* Brochure (PDF o enlace). Pegar aquí la URL cuando exista; mientras esté vacía no se muestra nada. */
+  brochure: { url: "" },
+
   contacto: {
     direccion: "Cra 64a # 5 - 75, Cali, Colombia",
     telefonos: [
@@ -16,6 +19,20 @@ window.HELICO = {
   },
 
   proyectos: [
+    {
+      id: "universidad", grupo: "ejecutados", tipo: "Obra educativa y vial", titular: "Obras de los bloques 1 y 2 y vía interna de una universidad en Buenaventura",
+      titulo: "Universidad en Buenaventura", ciudad: "Buenaventura", fechas: "2018 – 2025",
+      resumen: "Obras de los bloques 1 y 2 y una vía interna en una institución educativa.",
+      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano. Dentro del mismo campus también construimos una vía interna en concreto.",
+      foto: "img/universidad-1.webp", alt: "Vista aérea de los edificios del campus rodeados de selva", foco: "30% 60%",
+      galeria: [
+        { foto: "img/universidad-2.webp", alt: "Vista aérea del conjunto de edificios del campus", pie: "Vista aérea del campus" },
+        { foto: "img/universidad-3.webp", alt: "Vista aérea cercana de las cubiertas y patios del campus", pie: "Vista aérea del campus" },
+        { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso y el entorno del campus", pie: "Vista aérea del campus" },
+        { foto: "img/universidad-via-1.webp", alt: "Vía en concreto entre vegetación", pie: "Vía interna terminada", foco: "50% 55%" },
+        { foto: "img/universidad-via-2.webp", alt: "Volqueta descargando material sobre el trazado de la vía", pie: "Vía interna durante la obra", foco: "50% 65%" }
+      ]
+    },
     {
       id: "hotel", grupo: "ejecutados", tipo: "Rehabilitación estructural", titular: "Rehabilitación estructural de un establecimiento hotelero en Pereira",
       titulo: "Establecimiento hotelero", ciudad: "Pereira", fechas: "Agosto – octubre 2026",
@@ -31,28 +48,6 @@ window.HELICO = {
         { foto: "img/hotel-3.webp", alt: "Habitación con un muro roto y escombros en el piso", pie: "Daños tras el sismo" },
         { foto: "img/hotel-4.webp", alt: "Operario retirando escombros junto a un muro descubierto", pie: "Retiro de escombros" },
         { foto: "img/hotel-5.webp", alt: "Muro abierto y ladrillos acumulados en el piso", pie: "Intervención de muros" }
-      ]
-    },
-    {
-      id: "universidad", grupo: "ejecutados", tipo: "Obra educativa", titular: "Obras de los bloques 1 y 2 de una universidad en Buenaventura",
-      titulo: "Universidad en Buenaventura", ciudad: "Buenaventura", fechas: "2018 – 2025",
-      resumen: "Obras de los bloques 1 y 2 de una institución educativa.",
-      detalle: "En 2018 obtuvimos el contrato para ejecutar las obras de los bloques 1 y 2 de esta institución educativa. El proyecto fortaleció nuestra experiencia técnica y operativa y consolidó nuestra presencia en el Pacífico colombiano.",
-      foto: "img/universidad-1.webp", alt: "Vista aérea de los edificios del campus rodeados de selva", foco: "30% 60%",
-      galeria: [
-        { foto: "img/universidad-2.webp", alt: "Vista aérea del conjunto de edificios del campus", pie: "Vista aérea del campus" },
-        { foto: "img/universidad-3.webp", alt: "Vista aérea cercana de las cubiertas y patios del campus", pie: "Vista aérea del campus" },
-        { foto: "img/universidad-4.webp", alt: "Vista aérea del acceso y el entorno del campus", pie: "Vista aérea del campus" }
-      ]
-    },
-    {
-      id: "via-universidad", grupo: "ejecutados", tipo: "Obra vial", titular: "Vía interna de una universidad en Buenaventura",
-      titulo: "Vía interna universitaria", ciudad: "Buenaventura", fechas: "",
-      resumen: "Construcción de una vía dentro del campus de una institución educativa.",
-      detalle: "Construimos una vía interna en concreto dentro del campus de una institución educativa en Buenaventura.",
-      foto: "img/universidad-via-1.webp", alt: "Vía en concreto entre vegetación", foco: "50% 55%",
-      galeria: [
-        { foto: "img/universidad-via-2.webp", alt: "Volqueta descargando material sobre el trazado de la vía", pie: "Vía durante la obra", foco: "50% 65%" }
       ]
     },
     {
@@ -86,6 +81,12 @@ window.HELICO = {
       ],
       resumen: "Local comercial para mascotas, ahora en adecuación para peluquería y spa canino.",
       detalle: "Lideramos el local comercial para mascotas desde la etapa inicial, con estudios de suelos, diseño arquitectónico y planificación de obra, hasta su ejecución y entrega para apertura en agosto de 2026. Ahora estamos adecuando el espacio para una peluquería y spa canino."
+    },
+    {
+      id: "edificio-novena", grupo: "en-curso", tipo: "Recuperación de edificio de apartamentos", titular: "Recuperación de un edificio de apartamentos de residencias",
+      titulo: "Edificio de apartamentos", ciudad: "Cali", fechas: "",
+      resumen: "Recuperación de un edificio de apartamentos de residencias.",
+      detalle: "Recuperación de un edificio de apartamentos de residencias. Fotos pendientes."
     },
     {
       id: "tiffany", grupo: "futuro", tipo: "Centro empresarial", titular: "Futuro: Tiffany Business Center en Buenaventura",
