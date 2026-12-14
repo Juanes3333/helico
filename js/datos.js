@@ -85,8 +85,16 @@ window.HELICO = {
     {
       id: "edificio-novena", grupo: "en-curso", tipo: "Recuperación de edificio de apartamentos", titular: "Recuperación de un edificio de apartamentos de residencias",
       titulo: "Edificio de apartamentos", ciudad: "Cali", fechas: "",
+      foto: "img/edificio-novena-1.webp", alt: "Fachada del edificio de apartamentos con ventanal central y balcones curvos", foco: "50% 40%",
+      vertical: true,
+      galeria: [
+        { foto: "img/edificio-novena-1.webp", alt: "Fachada del edificio de apartamentos con ventanal central y balcones curvos", pie: "Fachada" },
+        { foto: "img/edificio-novena-3.webp", alt: "Costado del edificio a contraluz con fisuras visibles en el muro", pie: "Estado del edificio" },
+        { foto: "img/edificio-novena-2.webp", alt: "Estructura metálica y perfiles en la cubierta durante la intervención", pie: "Estructura de cubierta" },
+        { foto: "img/edificio-novena-4.webp", alt: "Cubierta con lámina nueva instalada sobre la teja existente", pie: "Cubierta nueva" }
+      ],
       resumen: "Recuperación de un edificio de apartamentos de residencias.",
-      detalle: "Recuperación de un edificio de apartamentos de residencias. Fotos pendientes."
+      detalle: "Recuperación de un edificio de apartamentos de residencias, con intervención de su estructura y de la cubierta."
     },
     {
       id: "tiffany", grupo: "futuro", tipo: "Centro empresarial", titular: "Futuro: Tiffany Business Center en Buenaventura",
